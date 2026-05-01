@@ -39,6 +39,16 @@
         "procedimiento": ["CNPP_131", "CNPP_211"],
         "derechos": ["CPEUM_20_C", "LGV_7"]
       }
+    },
+    {
+      "id": "violacion",
+      "nombre": "Violación",
+      "fundamentos": {
+        "principal": ["CP_MICH_180"],
+        "agravantes": [],
+        "procedimiento": ["CNPP_131", "CNPP_211", "CNPP_154"],
+        "derechos": ["CPEUM_20_C", "LGV_7"]
+      }
     }
   ]
 }

@@ -58,5 +58,17 @@
     "articulo": "303",
     "texto": "Se sancionará como robo calificado el que se cometa:\nI. Con violencia en las personas o en las cosas;\nII. De noche o en lugar despoblado...",
     "tags": ["robo", "calificado", "violencia"]
+  },
+  "CP_MICH_180": {
+    "ley": "Código Penal del Estado de Michoacán",
+    "articulo": "180",
+    "texto": "Artículo 180. Violación. A quien por medio de la violencia física o moral tenga cópula con una persona, sea cual fuere su sexo, se le impondrán de ocho a veinte años de prisión y multa de quinientas a un mil veces el valor diario de la Unidad de Medida y Actualización.",
+    "tags": ["violación", "libertad sexual", "violencia"]
+  },
+  "CNPP_154": {
+    "ley": "Código Nacional de Procedimientos Penales",
+    "articulo": "154",
+    "texto": "Procedencia de las medidas cautelares. El Juez de control, a solicitud del Ministerio Público o de la víctima u ofendido, podrá imponer al imputado una o varias de las medidas cautelares previstas en este Código, cuando se haya formulado imputación y el imputado se haya acogido al término constitucional o se le haya dictado auto de vinculación a proceso.",
+    "tags": ["medidas cautelares", "procedimiento"]
   }
 }
