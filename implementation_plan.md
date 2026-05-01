@@ -114,7 +114,7 @@ Para evitar alucinaciones, el proceso desde el PDF oficial al JSON debe ser dete
 ## 8. Plan de Implementación (Tareas de ~20 min)
 
 - `[ ]` **Tarea 1:** Setup del proyecto base (HTML, CSS, JS) y layout estructural en columnas.
-- `[ ]` **Tarea 2:** Creación y diseño del esquema de `data/articulos.json` y `data/relaciones.json`.
+- `[ ]` **Tarea 2:** Creación y diseño del esquema de `www/data/articulos.json` y `www/data/relaciones.json`.
 - `[ ]` **Tarea 3:** Población manual de datos para 1 delito (ej. Robo en Michoacán) como prueba de concepto.
 - `[ ]` **Tarea 4:** Implementar lógica `fetch()` en Vanilla JS para cargar los catálogos JSON.
 - `[ ]` **Tarea 5:** Desarrollar el buscador/selector principal y checkboxes de modificadores en la UI.

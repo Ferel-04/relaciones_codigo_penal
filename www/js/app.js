@@ -23,20 +23,18 @@ const dom = {
 // Inicialización
 async function init() {
     try {
-        // Cargar datos
-        const [artsRes, relsRes] = await Promise.all([
-            fetch('data/articulos.json').then(r => r.json()),
-            fetch('data/relaciones.json').then(r => r.json())
-        ]);
+        console.log("Cargando base de datos desde variables globales...");
         
-        state.articulos = artsRes;
-        state.relaciones = relsRes;
+        // Usar las variables definidas en data/articulos.js y data/relaciones.js
+        state.articulos = ARTICULOS_DB;
+        state.relaciones = RELACIONES_DB;
         
         poblarSelector(state.relaciones.delitos);
         configurarEventos();
+        console.log("Carga exitosa (Modo Offline/Local).");
     } catch (error) {
-        console.error("Error cargando los datos iniciales:", error);
-        alert("Error cargando la base de datos legal. Asegúrese de estar ejecutando un servidor local.");
+        console.error("Fallo en inicialización:", error);
+        alert(`❌ ERROR CRÍTICO:\n${error.message}`);
     }
 }
 
