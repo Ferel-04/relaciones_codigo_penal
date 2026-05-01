@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correlación Jurídica | LegalTech MVP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-content">
+            <h1>⚖️ Correlación Jurídica</h1>
+            <p class="subtitle">Asistencia rápida para fundamentación en fiscalías (Michoacán)</p>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <!-- Panel de Control (Búsqueda y Contexto) -->
+        <section class="control-panel">
+            <div class="search-section">
+                <label for="crime-search">Buscar Delito o Escenario:</label>
+                <div class="search-wrapper">
+                    <select id="crime-search" class="search-input">
+                        <option value="">Selecciona o escribe un delito...</option>
+                        <!-- Opciones dinámicas -->
+                    </select>
+                </div>
+            </div>
+
+            <div class="context-section">
+                <h3>Modificadores y Contexto:</h3>
+                <div class="checkbox-group" id="context-modifiers">
+                    <!-- Checkboxes dinámicos -->
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="mod-flagrancia" value="flagrancia">
+                        <span>Detención en flagrancia</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="mod-arma" value="arma">
+                        <span>Uso de arma de fuego</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="mod-menor" value="menor">
+                        <span>Víctima menor de edad</span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="action-section">
+                <button id="btn-correlacion" class="btn primary-btn">Generar Correlación</button>
+                <button id="btn-copy" class="btn secondary-btn" disabled>📋 Copiar Citas</button>
+            </div>
+        </section>
+
+        <!-- Resultados -->
+        <section class="results-panel" id="results-panel">
+            <div class="results-grid">
+                <!-- Columna 1: Tipo Penal -->
+                <div class="result-column">
+                    <div class="column-header">
+                        <h2>⚖️ Tipo Penal</h2>
+                        <span class="law-badge">CP Estatal</span>
+                    </div>
+                    <div class="column-content" id="col-penal">
+                        <div class="empty-state">Selecciona un delito para ver la fundamentación.</div>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Agravantes -->
+                <div class="result-column">
+                    <div class="column-header">
+                        <h2>🚨 Agravantes</h2>
+                        <span class="law-badge">CP Estatal</span>
+                    </div>
+                    <div class="column-content" id="col-agravantes">
+                        <div class="empty-state">-</div>
+                    </div>
+                </div>
+
+                <!-- Columna 3: Procedimiento -->
+                <div class="result-column">
+                    <div class="column-header">
+                        <h2>📋 Procedimiento</h2>
+                        <span class="law-badge">CNPP</span>
+                    </div>
+                    <div class="column-content" id="col-procedimiento">
+                        <div class="empty-state">-</div>
+                    </div>
+                </div>
+
+                <!-- Columna 4: Derechos -->
+                <div class="result-column">
+                    <div class="column-header">
+                        <h2>🛡️ Derechos</h2>
+                        <span class="law-badge">CPEUM / LGV</span>
+                    </div>
+                    <div class="column-content" id="col-derechos">
+                        <div class="empty-state">-</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
